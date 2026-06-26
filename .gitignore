@@ -1,0 +1,7 @@
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+vendor/
+node_modules/

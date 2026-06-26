@@ -1,0 +1,52 @@
+.block_ai_difficulties-report h6 {
+    margin-top: .75rem;
+    margin-bottom: .35rem;
+    font-size: .9rem;
+}
+
+.block_ai_difficulties-topics,
+.block_ai_difficulties-recent {
+    padding-left: 1.25rem;
+    margin-bottom: .5rem;
+}
+
+.block_ai_difficulties-topics > li {
+    margin-bottom: .55rem;
+}
+
+.block_ai_difficulties-topicname {
+    font-weight: 600;
+}
+
+.block_ai_difficulties-report details {
+    margin-top: .2rem;
+}
+
+.block_ai_difficulties-report summary {
+    cursor: pointer;
+    font-size: .8rem;
+}
+
+.block_ai_difficulties-report details ul {
+    padding-left: 1rem;
+    margin-top: .25rem;
+    margin-bottom: 0;
+}
+
+.block_ai_difficulties-ai-summary {
+    border-left: 3px solid #0f6fc5;
+    padding-left: .55rem;
+    margin: .65rem 0 .8rem;
+}
+
+.block_ai_difficulties-ai-summary-content p:last-child {
+    margin-bottom: 0;
+}
+
+.block_ai_difficulties-outdated {
+    opacity: .78;
+}
+
+.block_ai_difficulties-empty {
+    color: #6a737b;
+}
